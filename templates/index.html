@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Spell Checker</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 40px;
+            background: linear-gradient(135deg, #3f87a6, #ebf8e1);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        h2 {
+            color: #1a1a1a;
+            animation: slideDown 0.8s ease;
+        }
+
+        textarea {
+            width: 90%;
+            padding: 12px;
+            font-size: 16px;
+            border-radius: 10px;
+            border: 2px solid #386fa4;
+            transition: 0.3s;
+            outline: none;
+            animation: popIn 0.8s ease;
+        }
+
+        textarea:focus {
+            border-color: #274c77;
+            box-shadow: 0 0 10px rgba(39, 76, 119, 0.4);
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #386fa4;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            animation: fadeIn 1s ease;
+        }
+
+        button:hover {
+            background: #274c77;
+            transform: scale(1.05);
+        }
+
+        #suggestionsBox div {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            margin-top: 10px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+            animation: fadeUp 0.6s ease;
+        }
+
+        #suggestionsBox button {
+            background: #f4a261;
+            margin: 4px;
+            border-radius: 6px;
+            border: none;
+            padding: 6px 12px;
+            color: #fff;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #suggestionsBox button:hover {
+            background: #e76f51;
+            transform: scale(1.08);
+        }
+
+        #correctedText {
+            background: white;
+            padding: 12px;
+            font-size: 18px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 12px rgba(0,0,0,0.1);
+            animation: fadeUp 1s ease;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes fadeUp {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes slideDown {
+            from {opacity: 0; transform: translateY(-20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes popIn {
+            from {opacity: 0; transform: scale(0.95);}
+            to {opacity: 1; transform: scale(1);}
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>✨ Spell Checker Application</h2>
+
+    <textarea id="inputText" rows="5" 
+        placeholder="Type your text here..."></textarea>
+    <br><br>
+
+    <button onclick="checkSpelling()">Check Spelling</button>
+
+    <h3>🔍 Suggestions:</h3>
+    <div id="suggestionsBox"></div>
+
+    <h3>✅ Corrected Text:</h3>
+    <p id="correctedText"></p>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

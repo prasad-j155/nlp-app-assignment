@@ -1,0 +1,26 @@
+!-
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Spell Checker</title>
+</head>
+<body style="font-family: Arial; margin: 40px;">
+
+    <h2>Spell Checker Application</h2>
+
+    <textarea id="inputText" rows="5" cols="60"
+        placeholder="Type your text here..."></textarea>
+    <br><br>
+
+    <button onclick="checkSpelling()">Check Spelling</button>
+
+    <h3>Suggestions:</h3>
+    <div id="suggestionsBox"></div>
+
+    <h3>Corrected Text:</h3>
+    <p id="correctedText"></p>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
